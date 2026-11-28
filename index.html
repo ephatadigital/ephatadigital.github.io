@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sites para Indústrias e Construtoras em Joinville | Ephatá Digital</title>
+<meta name="description" content="Criação de sites e landing pages para indústrias e construtoras. Estúdio em Joinville (SC), com atendimento em todo o Brasil. Peça seu orçamento pelo WhatsApp.">
+<link rel="canonical" href="https://ephatadigital.com.br/">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#141b20">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Ephatá Digital">
+<meta property="og:url" content="https://ephatadigital.com.br/">
+<meta property="og:title" content="Ephatá Digital | Sites que abrem portas para indústrias e construtoras">
+<meta property="og:description" content="Sites e landing pages que transformam visitantes em pedidos de orçamento. Joinville (SC), atendimento em todo o Brasil.">
+<meta property="og:image" content="https://ephatadigital.com.br/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ephatá Digital: sites que abrem portas para indústrias e construtoras">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Ephatá Digital","url":"https://ephatadigital.com.br/","logo":"https://ephatadigital.com.br/assets/favicon.png","image":"https://ephatadigital.com.br/assets/og.jpg","description":"Criação de sites, landing pages e automações para indústrias e construtoras.","telephone":"+55 47 99618-4056","address":{"@type":"PostalAddress","addressLocality":"Joinville","addressRegion":"SC","addressCountry":"BR"},"areaServed":{"@type":"Country","name":"Brasil"},"founder":{"@type":"Person","name":"Fabiane Zilz"},"sameAs":["https://www.instagram.com/ephatadigital"],"knowsAbout":["Criação de sites","Landing pages","Sites para indústrias","Sites para construtoras","Modernização de sites","Automações"]}
+</script>
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Manrope:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: cinematográfico, confiante, caloroso — um estúdio que abre portas.
+IDEA: um filme em planos; a rolagem é a câmera e o símbolo é uma porta que se abre (Ephatá = abre-te).
+PICTURE: o símbolo 3D real, separado em moldura e porta, com luz atrás da abertura.
+COLOUR and TYPE: grafite profundo + creme + laranja da marca; Sora nos títulos, Manrope no texto.
+LAYOUT: cenas fixas na tela (sticky) que avançam com a rolagem; serviços em trilho horizontal; projetos empilhados.
+*/
+:root{color-scheme:dark;--ink:#141b20;--graph:#1f2a31;--graph2:#2a3740;--cream:#f6efe6;--cream2:#ece2d4;--terra:#e0661f;--terra2:#b9501a;--mut:#9aa7ae;--mutd:#5b6870;--r:22px;
+--fd:"Sora",system-ui,sans-serif;--fb:"Manrope",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--ink);color:var(--cream);font:17px/1.6 var(--fb);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--fd);letter-spacing:-.025em;margin:0;text-wrap:balance}
+p{margin:0}
+.wrap{width:min(1240px,100% - 2*max(5vw,20px));margin-inline:auto}
+.grain{position:fixed;inset:-50%;z-index:90;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:grain 1s steps(4) infinite}
+@keyframes grain{25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-1%,-2%)}}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font:600 15px var(--fb);text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .3s,background .3s,border-color .3s,color .3s,box-shadow .3s}
+.btn svg{width:18px;height:18px;transition:transform .3s}
+.btn:hover svg{transform:translateX(4px)}
+.btn-p{background:var(--terra);color:#fff;box-shadow:0 14px 34px -12px rgba(224,102,31,.7)}
+.btn-p:hover{transform:translateY(-2px);background:#ec742c}
+.btn-g{border-color:rgba(246,239,230,.28);color:var(--cream)}
+.btn-g:hover{border-color:var(--terra);color:var(--terra)}
+.btn-d{border-color:rgba(20,27,32,.25);color:var(--ink)}
+.btn-d:hover{border-color:var(--terra2);color:var(--terra2)}
+:focus-visible{outline:2px solid var(--terra);outline-offset:3px}
+
+/* cabeçalho */
+.top{position:fixed;inset:0 0 auto;z-index:60;transition:background .4s,backdrop-filter .4s}
+.top.on{background:rgba(20,27,32,.88);backdrop-filter:blur(14px);box-shadow:0 1px 0 rgba(255,255,255,.06)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img:first-child{height:38px;width:auto}
+.brand img:last-child{height:30px;width:auto}
+.nav{display:flex;gap:30px}
+.nav a{font-size:14px;font-weight:500;color:rgba(246,239,230,.75);text-decoration:none;transition:color .25s}
+.nav a:hover{color:var(--terra)}
+.menu-b{display:none;background:none;border:0;color:var(--cream);width:44px;height:44px;cursor:pointer}
+.mnav{display:none}
+@media(max-width:900px){.nav,.top .btn{display:none}.menu-b{display:grid;place-items:center}
+ .mnav.open{display:flex;flex-direction:column;gap:18px;padding:24px max(5vw,20px) 32px;background:rgba(20,27,32,.96)}
+ .mnav a{font:600 24px var(--fd);text-decoration:none}}
+
+/* CENA 1 — a porta */
+.hero{height:240vh;position:relative}
+@media(max-width:900px){.hero{height:200vh}}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:radial-gradient(120% 90% at 70% 45%,#2b3943 0%,#18222a 45%,#0e1418 100%)}
+.beams{position:absolute;inset:-20%;background:conic-gradient(from 200deg at 72% 50%,transparent 0deg,rgba(224,102,31,.10) 18deg,transparent 40deg,rgba(246,239,230,.05) 70deg,transparent 95deg,rgba(224,102,31,.08) 140deg,transparent 170deg);filter:blur(30px);animation:spin 40s linear infinite;opacity:calc(1 - var(--z,0))}
+@keyframes spin{to{transform:rotate(360deg)}}
+.floor{position:absolute;left:0;right:0;bottom:0;height:34%;background:linear-gradient(to top,rgba(224,102,31,.10),transparent);opacity:calc(1 - var(--z,0))}
+.portal{--sx:21vw;--sy:0vh;position:absolute;left:50%;top:50%;height:min(64vh,560px);aspect-ratio:590/638;transform:translate(-50%,-50%) translate(calc(var(--sx)*var(--k,1)),calc(var(--sy)*var(--k,1))) scale(var(--s,1));transform-origin:76% 52%;perspective:1100px;will-change:transform}
+.portal img{position:absolute;inset:0;width:100%;height:100%}
+.glow{position:absolute;left:46%;top:12%;width:52%;height:76%;background:radial-gradient(closest-side,#fff8ec,#ffd9b0 45%,rgba(224,102,31,.55) 75%,transparent);filter:blur(6px);opacity:var(--o,0)}
+.door{transform-origin:96% 50%;transform:rotateY(calc(var(--o,0)*106deg));filter:brightness(calc(1 - var(--o,0)*.35));will-change:transform}
+.halo{position:absolute;inset:-25%;background:radial-gradient(closest-side,rgba(224,102,31,.35),transparent 70%);filter:blur(30px);opacity:calc(.8 - var(--o,0)*.4)}
+.flood{position:absolute;inset:0;background:radial-gradient(circle at 50% 50%,#fffaf2,var(--cream) 60%);opacity:var(--f,0);pointer-events:none}
+.htext{position:absolute;left:0;right:0;top:50%;transform:translateY(calc(-50% - var(--t,0)*50px));opacity:calc(1 - var(--t,0)*1.2);filter:blur(calc(var(--t,0)*8px))}
+.htext .in{max-width:640px}
+.kick{display:inline-flex;align-items:center;gap:10px;font-size:14px;color:var(--mut);margin-bottom:26px}
+.kick i{width:8px;height:8px;border-radius:50%;background:var(--terra);box-shadow:0 0 14px var(--terra)}
+.h1{font-size:clamp(38px,min(6.2vw,9.4vh),84px);line-height:1.02;font-weight:700}
+@media(min-width:901px){.htext{top:calc(50% + 38px)}}
+.h1 em{font-style:normal;color:var(--terra)}
+.lede{margin-top:26px;font-size:clamp(17px,1.5vw,20px);color:rgba(246,239,230,.78);max-width:520px}
+.ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:38px}
+.cap{position:absolute;left:0;right:0;bottom:9vh;text-align:center;font:600 clamp(22px,3vw,40px) var(--fd);letter-spacing:-.02em;opacity:var(--c,0);transform:translateY(calc((1 - var(--c,0))*20px))}
+.cap span{display:block;font:500 15px var(--fb);letter-spacing:0;color:var(--mut);margin-top:8px}
+.hint{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);font-size:13px;color:var(--mut);display:flex;flex-direction:column;align-items:center;gap:10px;opacity:calc(1 - var(--t,0)*3)}
+.hint b{width:1px;height:42px;background:linear-gradient(var(--terra),transparent);animation:drip 2s ease-in-out infinite;transform-origin:top}
+@keyframes drip{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+.intro-in{animation:rise 1.2s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(40px)}}
+.portal-in{animation:pin 1.8s cubic-bezier(.2,.8,.2,1) both}
+@keyframes pin{from{opacity:0;filter:blur(14px)}}
+@media(max-width:900px){
+ .portal{--sx:0vw;--sy:-19vh;height:min(36vh,330px)}
+ .htext{top:auto;bottom:11vh;transform:translateY(calc(var(--t,0)*-50px))}
+ .h1{font-size:clamp(34px,9vw,52px)}
+ .lede{font-size:16px;margin-top:16px}.ctas{margin-top:24px}.kick{margin-bottom:14px}
+ .hint{display:none}
+}
+
+/* abertura no celular: símbolo no alto, texto embaixo, tudo proporcional à altura */
+@media(max-width:900px){
+ .portal{--sy:-23vh;height:min(29vh,300px)}
+ .htext{bottom:max(3.5vh,18px)}
+ .kick{font-size:13px;margin-bottom:10px}
+ .h1{font-size:clamp(28px,min(8.4vw,5.1vh),48px)}
+ .lede{font-size:15px;margin-top:12px}
+ .ctas{margin-top:20px}
+ .htext .btn-g{display:none}
+}
+@media(max-width:900px) and (max-height:700px){.lede{display:none}.portal{--sy:-21vh;height:28vh}}
+
+/* CENA 2 — conceito (texto que acende) */
+.concept{height:170vh;background:linear-gradient(180deg,#141b20,#1c262d);color:var(--cream);position:relative}
+.concept .pin{position:sticky;top:0;min-height:100vh;min-height:100svh;display:grid;align-items:center;padding:110px 0 60px}
+.concept .lbl{display:flex;align-items:center;gap:14px;font-weight:600;color:var(--terra);margin-bottom:34px}
+.concept .lbl img{width:34px}
+.words{font:600 clamp(24px,3vw,42px)/1.22 var(--fd);letter-spacing:-.02em;max-width:820px}
+.words span{opacity:.13;transition:opacity .35s}
+.words span.lit{opacity:1}
+.words span.acc.lit{color:var(--terra)}
+.ghost{position:absolute;right:-4vw;bottom:4vh;font:800 clamp(90px,19vw,300px)/1 var(--fd);letter-spacing:-.05em;color:rgba(246,239,230,.045);white-space:nowrap;pointer-events:none;transform:translateX(calc(var(--p,0)*-18%))}
+
+/* faixa cinética */
+.kin{background:var(--cream);color:var(--ink);overflow:hidden;padding:10px 0 70px}
+.kin .row{width:max-content;display:flex;gap:46px;white-space:nowrap;font:700 clamp(40px,7vw,104px)/1.05 var(--fd);letter-spacing:-.04em;will-change:transform}
+.kin .row span{flex:none;display:flex;align-items:center;gap:46px}
+.kin .row span::after{content:"";width:.28em;height:.28em;border-radius:50%;background:var(--terra)}
+.kin .row.b{color:rgba(20,27,32,.14)}
+
+/* serviços — lista interativa */
+.svc{background:linear-gradient(180deg,#1c262d,#141b20);padding:clamp(90px,11vw,150px) 0}
+.shead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px;margin-bottom:56px}
+.shead h2{font-size:clamp(36px,4.6vw,66px);line-height:1.03;max-width:720px}
+.shead p{color:var(--mut);max-width:400px}
+.slist{list-style:none;margin:0;padding:0;border-top:1px solid rgba(246,239,230,.14)}
+.slist li{border-bottom:1px solid rgba(246,239,230,.14);position:relative}
+.slist li::before{content:"";position:absolute;left:0;bottom:-1px;height:1px;width:100%;background:var(--terra);transform:scaleX(0);transform-origin:left;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.slist li:hover::before,.slist li.open::before{transform:scaleX(1)}
+.srow{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) 44px;align-items:center;gap:24px;padding:clamp(22px,3vw,36px) 0}
+.srow:focus-visible{outline:2px solid var(--terra);outline-offset:4px}
+.srow .nm{font:600 clamp(28px,3.6vw,52px)/1.05 var(--fd);letter-spacing:-.03em;transition:transform .5s cubic-bezier(.2,.8,.2,1),color .3s}
+.srow .ln{color:var(--mut);font-size:16px;transition:color .3s}
+.srow .pl{width:44px;height:44px;border-radius:50%;border:1px solid rgba(246,239,230,.25);display:grid;place-items:center;transition:transform .5s,background .3s,border-color .3s}
+.srow .pl svg{width:18px;height:18px}
+.slist li:hover .nm,.slist li.open .nm{transform:translateX(14px);color:var(--terra)}
+.slist li:hover .ln,.slist li.open .ln{color:var(--cream)}
+.slist li.open .pl{transform:rotate(45deg);background:var(--terra);border-color:var(--terra)}
+.sbody{display:grid;grid-template-rows:0fr;transition:grid-template-rows .6s cubic-bezier(.2,.8,.2,1)}
+.slist li.open .sbody{grid-template-rows:1fr}
+.sbody>div{overflow:hidden}
+.sbin{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) 44px;gap:24px;padding:0 0 34px}
+.sbin p{color:rgba(246,239,230,.78);max-width:460px;padding-left:14px}
+.sbin ul{margin:0;padding:0;list-style:none;display:grid;gap:9px;font-size:15px}
+.sbin ul li{border:0;display:flex;gap:10px;align-items:baseline}.sbin ul li::before{all:unset}
+.sbin ul li::after{content:"";order:-1;flex:none;width:6px;height:6px;border-radius:50%;background:var(--terra);transform:translateY(-2px)}
+.sbin a{margin-top:18px}
+@media(max-width:800px){.srow{grid-template-columns:minmax(0,1fr) 44px}.srow .ln{grid-column:1;grid-row:2;font-size:15px}.srow .pl{grid-row:1/3;grid-column:2}
+ .sbin{grid-template-columns:1fr}.sbin p{padding-left:0}.slist li:hover .nm,.slist li.open .nm{transform:none}}
+
+/* CENA 4 — projetos empilhados */
+.work{background:var(--cream);color:var(--ink);padding:120px 0 70px}
+.work .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px;margin-bottom:60px}
+.work h2{font-size:clamp(38px,5vw,72px);line-height:1.02;max-width:760px}
+.work .head p{color:#4b575e;max-width:380px}
+.stack{display:grid;gap:5vh;padding-bottom:6vh}
+.card{border:1px solid rgba(20,27,32,.08);position:sticky;top:calc(96px + var(--i)*16px);height:min(72vh,600px);border-radius:28px;overflow:hidden;display:grid;grid-template-columns:.9fr 1.1fr;background:var(--bgc);color:var(--fgc);transform-origin:50% 0;box-shadow:0 -20px 60px -30px rgba(0,0,0,.8);will-change:transform}
+.card .info{padding:clamp(26px,4vw,56px);display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+.card .type{font-weight:600;font-size:14px;opacity:.75}
+.card h3{font-size:clamp(32px,4vw,58px);line-height:1.02;margin-top:14px}
+.card p{opacity:.78;max-width:380px;margin-top:16px}
+.card .go{display:inline-flex;align-items:center;gap:8px;font-weight:700;text-decoration:none;border-bottom:2px solid currentColor;padding-bottom:3px;align-self:flex-start}
+.card .go svg{width:18px;height:18px;transition:transform .3s}.card .go:hover svg{transform:translate(3px,-3px)}
+.shot{position:relative;margin:clamp(18px,3vw,40px) clamp(18px,3vw,40px) clamp(18px,3vw,40px) 0;border-radius:16px;background:var(--shc);overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.shot .phone{position:absolute;left:50%;top:50%;height:88%;aspect-ratio:9/16.5;transform:translate(-50%,calc(-50% + var(--py,0)*1px)) rotate(-3deg);border-radius:32px;border:8px solid #0b0f12;background:#0b0f12;overflow:hidden;box-shadow:0 40px 80px -30px rgba(0,0,0,.8)}
+.shot .phone img{width:100%;height:100%;object-fit:cover;object-position:top}
+.shot.wide{align-self:center;aspect-ratio:var(--ar);height:auto;min-height:0}
+.shot .still{position:absolute;inset:0;overflow:hidden}
+.shot .still img{width:100%;height:100%;object-fit:cover;object-position:0 0;transform-origin:20% 40%;animation:kb 16s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.08) translate(.5%,-1%)}}
+.shot .sweep{position:absolute;inset:0;pointer-events:none;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.16) 48%,rgba(255,255,255,.04) 54%,transparent 62%);background-size:250% 100%;animation:sw 7s ease-in-out infinite}
+@keyframes sw{0%,55%{background-position:120% 0}100%{background-position:-60% 0}}
+@media(prefers-reduced-motion:reduce){.shot .still img,.shot .sweep{animation:none}}
+.shot .film{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:30% 50%}
+.mini{position:absolute;inset:0;container-type:inline-size;background:linear-gradient(90deg,rgba(10,13,16,.75),rgba(10,13,16,.2) 55%,transparent 80%);color:#fff;font-family:"Manrope",sans-serif}
+.mbar{display:flex;align-items:center;gap:4cqw;padding:3cqw 4cqw}
+.mbar img{width:12cqw;height:auto}
+.mn2{display:flex;gap:2.6cqw;margin-left:auto;font-size:1.7cqw;opacity:.85}.mn2 i{font-style:normal}
+.mbar b{background:#d9a21b;color:#1b1d1f;font-size:1.7cqw;padding:1.3cqw 2.4cqw;border-radius:.6cqw}
+.mtx{position:absolute;left:5cqw;bottom:9cqw;width:56cqw}
+.mk{font-size:1.8cqw;font-weight:600;color:#d9a21b;margin:0 0 1.6cqw}
+.mh{font:500 7.4cqw/.95 "Cormorant Garamond",Georgia,serif;margin:0}.mh em{color:#d9a21b}
+.ml{font-size:1.9cqw;line-height:1.45;opacity:.9;margin:2cqw 0 0;max-width:44cqw}
+.mb{display:flex;gap:1.6cqw;margin:3cqw 0 0}
+.mb b,.mb s{font-size:1.7cqw;padding:1.4cqw 2.4cqw;border-radius:.5cqw;text-decoration:none}
+.mb b{background:#d9a21b;color:#1b1d1f}.mb s{border:1px solid rgba(255,255,255,.5)}
+.shot .ctag{position:absolute;right:16px;bottom:16px;padding:6px 12px;border-radius:99px;background:#d9a21b;color:#1b1d1f;font:700 12px var(--fb)}
+.shot .url{position:absolute;left:18px;bottom:16px;padding:6px 12px;border-radius:99px;background:rgba(0,0,0,.35);backdrop-filter:blur(6px);font:600 12px var(--fb);color:#fff}
+@media(max-width:900px){.card{grid-template-columns:1fr;height:auto;min-height:70vh;top:calc(84px + var(--i)*12px)}.shot{margin:0 18px 18px;min-height:420px}}
+
+/* CENA 5 — processo */
+.proc{height:220vh;background:var(--cream);color:var(--ink);position:relative}
+.proc .pin{position:sticky;top:0;min-height:100vh;min-height:100svh;display:grid;align-content:center;padding:110px 0 60px}
+.proc h2{font-size:clamp(36px,5vw,70px);line-height:1.03;max-width:820px}
+.line{position:relative;margin-top:70px}
+.line .rail,.line .fill{position:absolute;left:0;right:0;top:27px;height:2px;background:rgba(20,27,32,.12)}
+.line .fill{background:var(--terra);transform-origin:left;transform:scaleX(var(--p,0))}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;list-style:none;margin:0;padding:0;position:relative}
+.steps li{opacity:.3;transform:translateY(16px);transition:opacity .6s,transform .6s}
+.steps li.on{opacity:1;transform:none}
+.steps b{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:var(--cream);border:2px solid rgba(20,27,32,.15);font:700 16px var(--fd);transition:background .5s,color .5s,border-color .5s}
+.steps li.on b{background:var(--terra);border-color:var(--terra);color:#fff}
+.steps h3{font-size:22px;margin-top:26px}
+.steps p{margin-top:10px;color:#4b575e;font-size:16px}
+@media(max-width:900px){.proc{height:auto}.proc .pin{position:static}.steps{grid-template-columns:1fr}.line .rail,.line .fill{display:none}.steps li{opacity:1;transform:none}}
+
+/* depoimento */
+.voice{margin:clamp(30px,5vw,60px) 0 0;background:var(--ink);color:var(--cream);border-radius:32px;padding:clamp(30px,4.5vw,64px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,56px);align-items:center;position:relative;overflow:hidden}
+.voice::before{content:"";position:absolute;right:-12%;top:-40%;width:60%;height:140%;background:radial-gradient(closest-side,rgba(224,102,31,.22),transparent);pointer-events:none}
+.voice .vq{position:relative}
+.voice .q{display:block;font:700 clamp(80px,9vw,120px)/.6 var(--fd);color:var(--terra);height:.5em}
+.voice blockquote{margin:0}
+.voice blockquote p{font:600 clamp(26px,3vw,42px)/1.15 var(--fd);letter-spacing:-.025em}
+.voice blockquote p em{font-style:normal;color:var(--terra)}
+.voice figcaption{display:flex;align-items:center;gap:14px;margin-top:28px}
+.voice figcaption i{width:34px;height:2px;background:var(--terra)}
+.voice figcaption b{font:600 17px var(--fd);display:block}
+.voice figcaption span{font-size:15px;color:var(--mut)}
+.voice details{margin-top:22px;font-size:15px}
+.voice summary{cursor:pointer;color:var(--terra);font-weight:600;list-style:none;display:inline-flex;align-items:center;gap:8px;min-height:44px}
+.voice summary::-webkit-details-marker{display:none}
+.voice summary::after{content:"+";font-size:20px;line-height:1;transition:transform .3s}
+.voice details[open] summary::after{transform:rotate(45deg)}
+.voice details p{color:rgba(246,239,230,.75);margin-top:8px;line-height:1.65}
+.chips{position:relative;display:grid;gap:14px;padding:10px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent)}
+.crow{display:flex;gap:12px;width:max-content;animation:mq 34s linear infinite}
+.crow.r{animation-direction:reverse;animation-duration:40s}
+.crow.s{animation-duration:46s}
+.chips:hover .crow{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-50%)}}
+.chip{flex:none;display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:999px;background:rgba(246,239,230,.06);border:1px solid rgba(246,239,230,.12);font:600 16px var(--fb);white-space:nowrap;animation:bob 5s ease-in-out infinite}
+.chip:nth-child(2n){animation-delay:-2.5s}.chip:nth-child(3n){animation-delay:-1.2s}
+.chip::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--terra);box-shadow:0 0 10px var(--terra)}
+.chip.hot{background:var(--terra);border-color:var(--terra);color:#fff;box-shadow:0 14px 30px -14px rgba(224,102,31,.8)}
+.chip.hot::before{background:#fff;box-shadow:none}
+@keyframes bob{50%{transform:translateY(-5px)}}
+@media(max-width:800px){.voice{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.crow,.chip{animation:none}.crow{flex-wrap:wrap;width:auto}.crow>.dup{display:none}}
+
+/* quem cuida do projeto */
+.me{background:var(--cream);color:var(--ink);padding:clamp(70px,9vw,120px) 0 clamp(50px,6vw,80px)}
+.me .grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(34px,6vw,96px);align-items:center}
+.me .ph{position:relative;isolation:isolate}
+.me .ph img{width:100%;aspect-ratio:720/899;object-fit:cover;border-radius:28px;box-shadow:0 40px 80px -40px rgba(20,27,32,.55)}
+.me .ph::after{content:"";position:absolute;right:-16px;bottom:-16px;width:46%;height:46%;border-radius:28px;border:2px solid var(--terra);z-index:-1}
+.me .lbl{display:flex;align-items:center;gap:12px;font-weight:600;color:var(--terra2);margin-bottom:20px;font-size:15px}
+.me .lbl img{width:28px}
+.me h2{font-size:clamp(34px,4.4vw,60px);line-height:1.04}
+.me .txt{margin-top:24px;color:#4b575e;max-width:540px;font-size:18px}
+.me .who{margin-top:30px;padding-top:22px;border-top:1px solid rgba(20,27,32,.12);font:600 20px var(--fd);letter-spacing:-.01em}
+.me .who span{display:block;font:500 15px var(--fb);color:#4b575e;letter-spacing:0;margin-top:4px}
+.me .btn{margin-top:30px}
+@media(max-width:900px){.me .grid{grid-template-columns:1fr}.me .ph{max-width:420px;margin-right:16px}}
+
+/* orçamento */
+.quote{background:var(--cream);color:var(--ink);padding:40px 0 130px}
+.quote .grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(30px,5vw,80px);align-items:start}
+.quote h2{font-size:clamp(34px,4.4vw,60px);line-height:1.04}
+.quote .grid>div>p{margin-top:20px;color:#4b575e;max-width:420px}
+.direct{margin-top:34px;display:grid;gap:12px;font-size:16px}
+.direct a{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:600}
+.direct a:hover{color:var(--terra2)}
+.direct svg{width:20px;height:20px;color:var(--terra2)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:18px;background:#fff;border-radius:26px;padding:clamp(22px,3.5vw,44px);box-shadow:0 30px 70px -40px rgba(20,27,32,.45)}
+label{display:grid;gap:8px;font-size:14px;font-weight:600}
+label.full{grid-column:1/-1}
+input,select,textarea{font:16px var(--fb);color:var(--ink);background:#faf6f0;border:1.5px solid #e4d9ca;border-radius:14px;padding:14px 16px;min-height:52px;outline:none;transition:border-color .2s,box-shadow .2s;width:100%}
+textarea{resize:vertical;min-height:120px}
+input:focus,select:focus,textarea:focus{border-color:var(--terra);box-shadow:0 0 0 4px rgba(224,102,31,.15)}
+.err{color:#b3261e;font-size:13px;font-weight:500;min-height:0}
+.fsub{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.fsub button{border:0}
+.ok{font-size:15px}
+.ok a{font-weight:700;color:var(--terra2)}
+@media(max-width:900px){.quote .grid{grid-template-columns:1fr}}
+@media(max-width:600px){form{grid-template-columns:1fr}}
+
+/* final */
+.final{position:relative;background:radial-gradient(90% 80% at 50% 100%,#2b3943,#141b20 70%);text-align:center;padding:150px 0 140px;overflow:hidden}
+.final .sym{width:min(170px,34vw);margin:0 auto 46px;position:relative;aspect-ratio:590/638;perspective:700px}
+.final .sym img{position:absolute;inset:0;width:100%;height:100%}
+.final .sym .d2{transform-origin:96% 50%;transform:rotateY(calc(var(--o2,0)*70deg))}
+.final .sym .g2{position:absolute;left:46%;top:12%;width:52%;height:76%;background:radial-gradient(closest-side,#fff8ec,rgba(224,102,31,.5) 70%,transparent);opacity:var(--o2,0)}
+.final h2{font-size:clamp(38px,6vw,90px);line-height:1.02;max-width:1000px;margin:0 auto}
+.final h2 em{font-style:normal;color:var(--terra)}
+.final p{margin:26px auto 0;color:rgba(246,239,230,.75);max-width:520px;font-size:18px}
+.final .ctas{justify-content:center}
+
+footer{background:#0e1418;padding:70px 0 40px;font-size:15px;color:rgba(246,239,230,.7)}
+footer .grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+footer .grid>div>img{height:52px;width:auto}
+footer h4{margin:0 0 14px;font:600 14px var(--fb);color:var(--terra)}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+footer a{text-decoration:none}footer a:hover{color:var(--terra)}
+footer .base{margin-top:56px;padding-top:24px;border-top:1px solid rgba(246,239,230,.08);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:13px;color:var(--mutd)}
+@media(max-width:700px){footer .grid{grid-template-columns:1fr}}
+
+.fab{position:fixed;right:20px;bottom:20px;z-index:70;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(37,211,102,.7);transition:transform .3s}
+.fab:hover{transform:scale(1.08)}
+.fab svg{width:30px;fill:#fff}
+
+.rv{opacity:0;transform:translateY(34px);transition:opacity 1s cubic-bezier(.2,.8,.2,1),transform 1s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+/* movimento reduzido: sem cenas presas */
+@media (prefers-reduced-motion:reduce){
+ .grain,.beams,.hint b,.lp b.cta,.lp .wa{animation:none}
+ .hero{height:auto}.stage{position:relative;height:100vh}
+ .concept{height:auto}.concept .pin{position:static}.words span{opacity:1}
+ .proc{height:auto}.proc .pin{position:static}.steps li{opacity:1;transform:none}
+ .rv{opacity:1;transform:none;transition:none}
+ .door{transform:rotateY(35deg)}
+}
+@media(max-width:600px){.shot .ctag{font-size:10px;padding:4px 8px;bottom:10px;right:10px}}
+@media(max-width:900px){.shot.wide{min-height:0}}
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="Ephatá Digital, início"><img src="assets/symbol.webp" alt="" width="590" height="638"><img src="assets/wordmark-light.webp" alt="Ephatá Digital" width="716" height="220"></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#projetos">Projetos</a><a href="#conceito">Conceito</a><a href="#servicos">Serviços</a><a href="#processo">Processo</a><a href="#orcamento">Orçamento</a>
+    </nav>
+    <a class="btn btn-p" data-wa="Olá! Vim pelo site da Ephatá Digital e quero conversar sobre um projeto." href="#">Falar no WhatsApp</a>
+    <button class="menu-b" id="menuB" aria-label="Abrir menu" aria-expanded="false"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Menu móvel">
+    <a href="#projetos">Projetos</a><a href="#conceito">Conceito</a><a href="#servicos">Serviços</a><a href="#processo">Processo</a><a href="#orcamento">Orçamento</a>
+  </nav>
+</header>
+
+<main>
+<!-- CENA 1 -->
+<section class="hero" id="inicio" data-scene="hero">
+  <div class="stage">
+    <div class="beams" aria-hidden="true"></div>
+    <div class="floor" aria-hidden="true"></div>
+    <div class="portal portal-in" aria-hidden="true">
+      <div class="halo"></div>
+      <div class="glow"></div>
+      <img src="assets/frame.webp" alt="" width="590" height="638">
+      <img class="door" src="assets/door.webp" alt="" width="590" height="638">
+    </div>
+    <div class="htext">
+      <div class="wrap"><div class="in intro-in">
+        <p class="kick"><i></i>Joinville (SC) · Atendimento em todo o Brasil</p>
+        <h1 class="h1">Sites que abrem portas para <em>indústrias e construtoras.</em></h1>
+        <p class="lede">Criamos sites e automações que transformam visitantes em pedidos de orçamento, com a credibilidade técnica que o seu cliente exige.</p>
+        <div class="ctas">
+          <a class="btn btn-p" href="#orcamento">Quero um orçamento <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-g" href="#projetos">Ver projetos</a>
+        </div>
+      </div></div>
+    </div>
+    <p class="cap" aria-hidden="true">Ephatá. Abre-te.<span>do aramaico: “abre-te”</span></p>
+    <div class="hint" aria-hidden="true">Role para abrir<b></b></div>
+    <div class="flood" aria-hidden="true"></div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+<!-- CENA 4 -->
+<section class="work" id="projetos">
+  <div class="wrap">
+    <div class="head rv">
+      <h2>Empresas que já abriram portas com a Ephatá.</h2>
+      <p>Cada site é construído a partir da identidade e do objetivo de cada empresa. Clique para ver no ar.</p>
+    </div>
+    <div class="stack" id="stack"></div>
+    <figure class="voice rv">
+      <div class="vq">
+        <span class="q" aria-hidden="true">“</span>
+        <blockquote><p>Estamos recebendo novos contatos e, principalmente, <em>fechando mais serviços.</em></p></blockquote>
+        <figcaption><i></i><div><b>Junior</b><span>CEO da J&amp;H Soluções Industriais</span></div></figcaption>
+        <details><summary>Ler depoimento completo</summary><p>“Nossa experiência com o trabalho tem sido extremamente positiva! Desde a criação do site de exaustão industrial, ficamos muito satisfeitos com o resultado. O site ficou moderno, completo, interativo e muito bem estruturado, com funcionalidades que realmente facilitam a navegação e o contato dos clientes. Inclusive, já recebemos elogios de clientes sobre o site e tivemos relatos de pessoas que ainda não conheciam a J&amp;H e passaram a conhecer nosso trabalho por meio dele. Além da qualidade do site, o trabalho com o tráfego tem trazido resultados muito significativos para a empresa. Estamos recebendo novos contatos, alcançando potenciais clientes, conquistando novas oportunidades e, principalmente, fechando mais serviços. O que mais valorizamos é perceber que o trabalho não ficou apenas na parte visual ou na divulgação, mas está contribuindo diretamente para o crescimento da empresa e para a geração de novos negócios. Estamos muito satisfeitos com a parceria e com os resultados que estamos construindo juntos. Recomendamos o trabalho com toda a confiança!”</p></details>
+      </div>
+      <div class="chips" aria-label="Destaques do depoimento da J&amp;H">
+        <div class="crow"><span class="chip hot">Fechando mais serviços</span><span class="chip">Site moderno e completo</span><span class="chip">Elogios de clientes</span><span class="chip hot dup" aria-hidden="true">Fechando mais serviços</span><span class="chip dup" aria-hidden="true">Site moderno e completo</span><span class="chip dup" aria-hidden="true">Elogios de clientes</span></div>
+        <div class="crow r"><span class="chip">Novos contatos</span><span class="chip hot">Crescimento da empresa</span><span class="chip">Novas oportunidades</span><span class="chip dup" aria-hidden="true">Novos contatos</span><span class="chip hot dup" aria-hidden="true">Crescimento da empresa</span><span class="chip dup" aria-hidden="true">Novas oportunidades</span></div>
+        <div class="crow s"><span class="chip">Mais gente conhecendo a J&amp;H</span><span class="chip">Navegação fácil</span><span class="chip hot">Recomendamos com confiança</span><span class="chip dup" aria-hidden="true">Mais gente conhecendo a J&amp;H</span><span class="chip dup" aria-hidden="true">Navegação fácil</span><span class="chip hot dup" aria-hidden="true">Recomendamos com confiança</span></div>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<!-- CENA 2 -->
+<section class="concept" id="conceito" data-scene="concept">
+  <div class="pin"><div class="wrap">
+    <p class="lbl"><img src="assets/symbol.webp" alt="" width="590" height="638">O conceito · do aramaico</p>
+    <p class="words" id="words">Ephatá significa |abre-te.| É o que fazemos: abrimos caminhos para o seu negócio ser |encontrado e escolhido| no digital.</p>
+  </div></div>
+  <div class="ghost" aria-hidden="true">abre-te</div>
+</section>
+
+<div class="kin" aria-hidden="true">
+  <div class="row" data-dir="-1"><span>Landing pages</span><span>Sites institucionais</span><span>Modernização</span><span>Automações</span><span>Landing pages</span><span>Sites institucionais</span></div>
+  <div class="row b" data-dir="1"><span>Indústria</span><span>Construção civil</span><span>Metalurgia</span><span>Distribuidoras</span><span>Indústria</span><span>Construção civil</span></div>
+</div>
+
+<!-- SERVIÇOS -->
+<section class="svc" id="servicos">
+  <div class="wrap">
+    <div class="shead rv"><h2>O que construímos para <span style="color:var(--terra)">quem constrói.</span></h2><p>Soluções para empresas industriais e da construção: mostrar capacidade técnica, transmitir confiança e transformar visitas em pedidos de orçamento.</p></div>
+    <ul class="slist rv" id="slist"></ul>
+  </div>
+</section>
+
+<!-- CENA 5 -->
+<section class="proc" id="processo" data-scene="proc">
+  <div class="pin"><div class="wrap">
+    <h2>Uma boa ideia merece ser bem construída.</h2>
+    <div class="line"><div class="rail"></div><div class="fill"></div>
+      <ol class="steps" id="steps">
+        <li><b>1</b><h3>Entendimento</h3><p>Conversamos sobre seus clientes, objetivos e diferenciais.</p></li>
+        <li><b>2</b><h3>Planejamento e criação</h3><p>Estrutura, textos e visual aprovados com você antes de programar.</p></li>
+        <li><b>3</b><h3>Desenvolvimento</h3><p>Site rápido, adaptado ao celular e preparado para o Google.</p></li>
+        <li><b>4</b><h3>Publicação</h3><p>Domínio configurado, site no ar e orientação para os próximos passos.</p></li>
+      </ol>
+    </div>
+  </div></div>
+</section>
+
+<section class="me" id="quem">
+  <div class="wrap grid">
+    <div class="ph rv"><img src="assets/fabiane.webp" alt="Fabiane Zilz, fundadora da Ephatá Digital" width="720" height="899" loading="lazy"></div>
+    <div class="rv">
+      <p class="lbl"><img src="assets/symbol.webp" alt="" width="590" height="638">Quem vai cuidar do seu projeto</p>
+      <h2>Do primeiro contato ao site no ar, com a mesma pessoa.</h2>
+      <p class="txt">Sou a Fabiane, fundadora da Ephatá Digital. Acompanho cada projeto de perto, sem intermediários. Meu trabalho é traduzir a capacidade técnica da sua empresa em uma presença digital que gere confiança e pedidos de orçamento.</p>
+      <p class="who">Fabiane Zilz<span>Fundadora da Ephatá Digital</span></p>
+      <a class="btn btn-p" data-wa="Olá, Fabiane! Vim pelo site da Ephatá Digital e quero conversar sobre um projeto." href="#">Falar com a Fabiane <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<section class="quote" id="orcamento">
+  <div class="wrap grid">
+    <div class="rv">
+      <h2>Vamos abrir novas possibilidades para o seu negócio?</h2>
+      <p>Conte um pouco sobre a sua empresa. Respondemos pelo WhatsApp com os próximos passos e uma proposta sob medida.</p>
+      <div class="direct">
+        <a data-wa="Olá! Vim pelo site da Ephatá Digital." href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.4A9 9 0 1 1 21 12z"/></svg>(47) 99618-4056</a>
+        <a href="https://www.instagram.com/ephatadigital" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>@ephatadigital</a>
+      </div>
+    </div>
+    <form id="qf" class="rv" novalidate>
+      <label>Nome completo *<input name="nome" autocomplete="name" required><span class="err" data-e="nome"></span></label>
+      <label>Empresa<input name="empresa" autocomplete="organization"></label>
+      <label>WhatsApp com DDD *<input name="whats" type="tel" inputmode="tel" autocomplete="tel" placeholder="(47) 99999-9999" required><span class="err" data-e="whats"></span></label>
+      <label>Segmento<select name="segmento"><option value="">Selecione</option><option>Indústria</option><option>Construção civil</option><option>Distribuidora</option><option>Outro</option></select></label>
+      <label>Serviço desejado *<select name="servico" required>
+        <option value="">Selecione</option><option>Landing page</option><option>Site institucional</option><option>Modernização de site</option><option>Automação</option><option>Ainda não sei, preciso de orientação</option>
+      </select><span class="err" data-e="servico"></span></label>
+      <label class="full">Conte sobre o seu projeto<textarea name="detalhes" maxlength="1000" placeholder="Ex.: somos uma caldeiraria e queremos receber mais pedidos de orçamento pelo site."></textarea></label>
+      <div class="fsub"><button class="btn btn-p" type="submit">Enviar pelo WhatsApp <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><p class="ok" id="ok" role="status"></p></div>
+    </form>
+  </div>
+</section>
+
+<section class="final" data-scene="final">
+  <div class="wrap">
+    <div class="sym rv" aria-hidden="true"><div class="g2"></div><img src="assets/frame.webp" alt="" width="590" height="638"><img class="d2" src="assets/door.webp" alt="" width="590" height="638"></div>
+    <h2 class="rv">Está pronto para abrir <em>novas possibilidades?</em></h2>
+    <p class="rv">Vamos construir uma presença digital à altura da sua capacidade técnica.</p>
+    <div class="ctas rv"><a class="btn btn-p" data-wa="Olá! Estou pronto para abrir novas possibilidades com a Ephatá Digital." href="#">Começar pelo WhatsApp</a></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="grid">
+      <div><img src="assets/wordmark-light.webp" alt="Ephatá Digital" width="716" height="220"><p style="margin-top:18px;max-width:340px">Criação de sites e automações para indústrias e construtoras que querem ser encontradas e escolhidas.</p><p style="margin-top:12px">Joinville (SC) · Atendimento em todo o Brasil</p></div>
+      <div><h4>Navegação</h4><ul><li><a href="#projetos">Projetos</a></li><li><a href="#conceito">Conceito</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#processo">Processo</a></li><li><a href="#orcamento">Orçamento</a></li></ul></div>
+      <div><h4>Contato</h4><ul><li><a data-wa="Olá! Vim pelo site da Ephatá Digital." href="#">WhatsApp (47) 99618-4056</a></li><li><a href="https://www.instagram.com/ephatadigital" target="_blank" rel="noopener">Instagram @ephatadigital</a></li></ul></div>
+    </div>
+    <div class="base"><span>© 2026 Ephatá Digital. Todos os direitos reservados.</span><span>Abre-te.</span></div>
+  </div>
+</footer>
+
+<a class="fab" data-wa="Olá! Vim pelo site da Ephatá Digital e gostaria de conversar." href="#" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 13.9c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg></a>
+
+<script>
+{
+const WA = "5547996184056";
+const waLink = m => "https://wa.me/" + WA + "?text=" + encodeURIComponent(m);
+for (const a of document.querySelectorAll("[data-wa]")) { a.href = waLink(a.dataset.wa); a.target = "_blank"; a.rel = "noopener"; }
+
+/* projetos */
+const PROJECTS = [
+  { t: "J&H Soluções Industriais", k: "Site institucional", d: "Site institucional para uma empresa do setor industrial, organizado para apresentar serviços e gerar pedidos de orçamento.", u: "https://jehsolucoesindustriais.com/", bg: "#1f2a31", fg: "#f6efe6", sh: "linear-gradient(140deg,#34444f,#11181c)", m: "J&H", img: "jeh.webp", pc: "jeh-pc.webp", rec: "jeh-rec", ar: "1900/840", o: ["#e0661f", "#6c8796"] },
+  { t: "J&H Exaustão Industrial", k: "Página de serviço", d: "Página dedicada a uma linha de serviço específica, para comunicar a solução com clareza e levar ao contato.", u: "https://exaustao.jehsolucoesindustriais.com/", bg: "#e8edef", fg: "#17232b", sh: "linear-gradient(140deg,#9fb3bf,#3d525e)", m: "Exaustão", img: "exaustao.webp", pc: "exaustao-pc.webp", rec: "exaustao-rec", o: ["#ffffff", "#e0661f"] },
+  { t: "Tecville", k: "Site com 9 páginas", d: "Site completo, com várias páginas de conteúdo e pedido de orçamento, pensado para o celular e o computador.", u: "https://tecville.com.br/", bg: "#e0661f", fg: "#fff", sh: "linear-gradient(140deg,#1f2a31,#3b4c57)", m: "Tecville", img: "tecville.webp", pc: "tecville-pc.webp", o: ["#e0661f", "#f6efe6"] },
+  { t: "Lumiá Velas Aromáticas", k: "Site de marca", d: "Presença digital para uma marca de velas aromáticas artesanais, com visual que transmite aconchego e cuidado artesanal.", u: "https://lumiavelas.lovable.app/", bg: "#f3e6d6", fg: "#3b2a1e", sh: "linear-gradient(140deg,#e9d3b8,#c79a6a)", m: "Lumiá", img: "lumia.webp", pc: "lumia-pc.webp", rec: "lumia-rec", o: ["#fff3df", "#e0661f"] },
+  { t: "Basalto Construtora", k: "Projeto conceito · Construção civil", d: "Projeto criado pela Ephatá para mostrar o que um site de construtora pode ser: abertura em vídeo aéreo que vai do canteiro à entrega das chaves.", u: "https://claude.ai/artifact/UYDhmYPgcEorXmJjqgTHHS", bg: "#1b1d1f", fg: "#ece5d8", sh: "#0e1216", vid: "basalto.mp4", poster: "basalto.jpg", logo: "basalto-logo.png" }
+];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const host = u => u.replace(/^https?:\/\//, "").replace(/\/$/, "");
+document.getElementById("stack").innerHTML = PROJECTS.map((p, i) => `
+  <article class="card" style="--i:${i};--bgc:${p.bg};--fgc:${p.fg}">
+    <div class="info">
+      <div><span class="type">${esc(p.k)}</span><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p></div>
+      ${p.vid ? "" : `<a class="go" href="${esc(p.u)}" target="_blank" rel="noopener">Ver site no ar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M9 7h8v8"/></svg></a>`}
+    </div>
+    <div class="shot${p.vid || p.rec || p.pc ? " wide" : ""}" style="--shc:${p.sh};--ar:${p.ar || (p.rec ? "1900/911" : p.vid ? "16/9" : "16/10")}">
+      ${p.vid ? `<video class="film" src="assets/${p.vid}" poster="assets/${p.poster}" muted loop playsinline preload="none"></video><div class="mini" aria-hidden="true">
+          <div class="mbar"><img src="assets/${p.logo}" alt=""><span class="mn2"><i>A construtora</i><i>Empreendimentos</i><i>Contato</i></span><b>Agendar visita</b></div>
+          <div class="mtx"><p class="mk">Incorporação e construção</p><p class="mh">Do alicerce à entrega <em>das chaves.</em></p><p class="ml">Edifícios residenciais e corporativos construídos com prazo, transparência e engenharia de precisão.</p><p class="mb"><b>Ver empreendimentos</b><s>Falar com um consultor</s></p></div>
+        </div><span class="ctag">Projeto conceito</span>` : p.rec ? `<video class="film" src="assets/${p.rec}.mp4" poster="assets/${p.rec}.jpg" muted loop playsinline preload="none" style="object-position:0 0" aria-label="Abertura do site ${esc(p.t)}"></video>` : p.pc ? `<div class="still"><img src="assets/${p.pc}" alt="Abertura do site ${esc(p.t)}" loading="lazy"></div><span class="sweep" aria-hidden="true"></span>` : `<div class="phone"><img src="assets/${p.img}" alt="Site ${esc(p.t)} no celular" loading="lazy"></div>`}
+    </div>
+  </article>`).join("");
+
+const filmObs = new IntersectionObserver(es => es.forEach(e => { const v = e.target; if (e.isIntersecting) { const pr = v.play(); if (pr && pr.catch) pr.catch(() => {}); } else v.pause(); }), { threshold: .25 });
+document.querySelectorAll("video.film").forEach(v => filmObs.observe(v));
+
+
+/* serviços */
+const SVC = [
+  { n: "Landing pages", l: "Uma página por serviço, feita para gerar orçamento.", d: "Uma página para cada linha de serviço, como caldeiraria, exaustão ou estruturas metálicas. Feita para aparecer no Google e transformar a visita em pedido de orçamento.", b: ["Uma página por serviço ou produto", "Formulário de orçamento qualificado", "Pronta para Google Ads"], w: "Olá! Quero um orçamento de landing page." },
+  { n: "Sites institucionais", l: "Credibilidade técnica antes da primeira conversa.", d: "Quem compra na indústria pesquisa antes de ligar. Seu site apresenta estrutura, capacidade técnica e obras realizadas antes mesmo do primeiro contato.", b: ["Empresa, serviços, obras e contato", "Certificações, normas e diferenciais em destaque", "Preparado para buscas na sua região"], w: "Olá! Quero um orçamento de site institucional." },
+  { n: "Modernização de sites", l: "Seu site antigo, rápido e moderno de novo.", d: "Muitas indústrias ainda têm sites antigos, que não abrem bem no celular. Redesenhamos visual, textos e velocidade, mantendo o endereço que seus clientes já conhecem.", b: ["Diagnóstico do site atual", "Novo visual sem perder o que funciona", "Mais rápido e adaptado ao celular"], w: "Olá! Quero modernizar o site da minha empresa." },
+  { n: "Automações inteligentes", l: "Orçamentos organizados e respondidos sozinhos.", d: "Pedidos de orçamento organizados automaticamente, com resposta imediata ao cliente e aviso no WhatsApp da equipe comercial. Nenhuma oportunidade esquecida.", b: ["Orçamentos centralizados em planilha ou CRM", "Resposta automática ao cliente", "Aviso para o vendedor responsável"], w: "Olá! Quero saber mais sobre automações para minha empresa." }
+];
+const slist = document.getElementById("slist");
+slist.innerHTML = SVC.map((v, i) => `<li class="${i === 0 ? "open" : ""}">
+  <button class="srow" aria-expanded="${i === 0}" aria-controls="sb${i}" id="sr${i}"><span class="nm">${esc(v.n)}</span><span class="ln">${esc(v.l)}</span><span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span></button>
+  <div class="sbody" id="sb${i}" role="region" aria-labelledby="sr${i}"><div><div class="sbin"><p>${esc(v.d)}</p><div><ul>${v.b.map(x => `<li>${esc(x)}</li>`).join("")}</ul><a class="btn btn-p" href="${esc(waLink(v.w))}" target="_blank" rel="noopener">Pedir orçamento</a></div></div></div></div>
+</li>`).join("");
+slist.addEventListener("click", e => {
+  const b = e.target.closest(".srow"); if (!b) return;
+  const li = b.parentElement, was = li.classList.contains("open");
+  slist.querySelectorAll("li.open").forEach(x => { x.classList.remove("open"); x.querySelector(".srow").setAttribute("aria-expanded", "false"); });
+  if (!was) { li.classList.add("open"); b.setAttribute("aria-expanded", "true"); }
+});
+
+/* palavras do conceito */
+const wEl = document.getElementById("words");
+let acc = false;
+wEl.innerHTML = wEl.textContent.split(/(\|)/).map(part => {
+  if (part === "|") { acc = !acc; return ""; }
+  return part.split(/\s+/).filter(Boolean).map(w => `<span class="${acc ? "acc" : ""}">${esc(w)}</span>`).join(" ");
+}).join(" ");
+const words = [...wEl.querySelectorAll("span")];
+
+/* menu */
+const mb = document.getElementById("menuB"), mn = document.getElementById("mnav");
+mb.addEventListener("click", () => { const o = mn.classList.toggle("open"); mb.setAttribute("aria-expanded", o); });
+mn.addEventListener("click", e => { if (e.target.tagName === "A") { mn.classList.remove("open"); mb.setAttribute("aria-expanded", "false"); } });
+
+/* revelar ao entrar */
+const revealObs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); revealObs.unobserve(e.target); } }), { threshold: .15 });
+document.querySelectorAll(".rv").forEach(el => revealObs.observe(el));
+
+/* motor de cenas */
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+const top = document.getElementById("top");
+const hero = document.querySelector(".hero"), stage = hero.querySelector(".stage"), portal = hero.querySelector(".portal");
+const concept = document.querySelector(".concept"), ghost = concept.querySelector(".ghost");
+const proc = document.querySelector(".proc"), stepsEls = [...document.querySelectorAll("#steps li")], lineEl = proc.querySelector(".line");
+const kinRows = [...document.querySelectorAll(".kin .row")], kin = document.querySelector(".kin");
+const finalSec = document.querySelector(".final");
+const wide = () => innerWidth > 900;
+
+const prog = el => { const r = el.getBoundingClientRect(); const len = r.height - innerHeight; return len > 0 ? clamp(-r.top / len) : clamp((innerHeight - r.top) / (innerHeight + r.height)); };
+
+function frame() {
+  const vh = innerHeight;
+  top.classList.toggle("on", scrollY > 40);
+  if (!reduce) {
+    /* herói */
+    const p = prog(hero);
+    const t = clamp(p / .2), k = 1 - ease(clamp(p / .3)), o = ease(clamp((p - .16) / .36)), z = ease(clamp((p - .5) / .42));
+    const c = clamp((p - .3) / .1) * (1 - clamp((p - .55) / .08)), f = clamp((p - .74) / .2);
+    stage.style.setProperty("--t", t.toFixed(3));
+    stage.style.setProperty("--z", z.toFixed(3));
+    stage.style.setProperty("--c", c.toFixed(3));
+    stage.style.setProperty("--f", f.toFixed(3));
+    portal.style.setProperty("--k", k.toFixed(3));
+    portal.style.setProperty("--o", o.toFixed(3));
+    portal.style.setProperty("--s", (1 + z * z * 16).toFixed(3));
+
+    /* conceito */
+    const pc = prog(concept);
+    const lit = Math.floor(clamp(pc * 1.25) * words.length);
+    words.forEach((w, i) => w.classList.toggle("lit", i < lit));
+    ghost.style.setProperty("--p", pc.toFixed(3));
+
+    /* faixa cinética */
+    const rk = kin.getBoundingClientRect();
+    if (rk.bottom > 0 && rk.top < vh) { const s = (vh - rk.top) * .35; kinRows.forEach(r => r.style.transform = `translateX(${(r.dataset.dir === "1" ? -400 + s : -s)}px)`); }
+
+    /* projetos empilhados */
+    const cards = document.querySelectorAll(".card");
+    cards.forEach((cd, i) => {
+      const nx = cards[i + 1];
+      let kk = 0;
+      if (nx) { const nt = nx.getBoundingClientRect().top; const st = cd.getBoundingClientRect().top; kk = clamp(1 - (nt - st) / (vh * .8)); }
+      cd.style.transform = `scale(${(1 - kk * .07).toFixed(4)})`;
+      cd.style.filter = `brightness(${(1 - kk * .45).toFixed(3)})`;
+      const sc = cd.querySelector(".phone"); const r = cd.getBoundingClientRect();
+      if (sc) sc.style.setProperty("--py", clamp((r.top - vh * .3) * .06, -40, 40).toFixed(1));
+    });
+
+    /* processo */
+    if (wide()) {
+      const pp = prog(proc);
+      lineEl.style.setProperty("--p", clamp(pp * 1.35).toFixed(3));
+      stepsEls.forEach((s, i) => s.classList.toggle("on", pp * 1.35 >= i / 3 - .02));
+    }
+    /* final: porta entreaberta */
+    const rf = finalSec.getBoundingClientRect();
+    finalSec.style.setProperty("--o2", clamp((vh - rf.top) / (vh * .9)).toFixed(3));
+  }
+  ticking = false;
+}
+let ticking = false;
+const req = () => { if (!ticking) { ticking = true; requestAnimationFrame(frame); } };
+addEventListener("scroll", req, { passive: true });
+addEventListener("resize", req);
+frame();
+
+/* formulário → WhatsApp */
+const form = document.getElementById("qf"), ok = document.getElementById("ok");
+form.addEventListener("submit", e => {
+  e.preventDefault();
+  const d = Object.fromEntries(new FormData(form));
+  const errs = {};
+  if ((d.nome || "").trim().length < 3) errs.nome = "Informe seu nome completo.";
+  const digits = (d.whats || "").replace(/\D/g, "");
+  if (digits.length < 10 || digits.length > 13) errs.whats = "Informe um WhatsApp válido com DDD.";
+  if (!d.servico) errs.servico = "Escolha um serviço.";
+  form.querySelectorAll(".err").forEach(el => el.textContent = errs[el.dataset.e] || "");
+  if (Object.keys(errs).length) { ok.textContent = ""; return; }
+  const msg = `Olá, Ephatá Digital! Gostaria de solicitar um orçamento.\n\nNome: ${d.nome.trim()}\nEmpresa: ${(d.empresa || "").trim() || "-"}\nWhatsApp: ${d.whats.trim()}\nSegmento: ${d.segmento || "-"}\nServiço: ${d.servico}\nProjeto: ${(d.detalhes || "").trim() || "-"}`;
+  const link = waLink(msg);
+  let w = null; try { w = window.open(link, "_blank", "noopener"); } catch (_) {}
+  ok.innerHTML = w ? "Abrimos o WhatsApp com sua mensagem pronta." : `Tudo certo! <a href="${esc(link)}" target="_blank" rel="noopener">Toque aqui para enviar pelo WhatsApp</a>.`;
+});
+}
+</script>
+</body>
+</html>
