@@ -508,7 +508,7 @@ footer .base{margin-top:56px;padding-top:24px;border-top:1px solid rgba(246,239,
     <div class="grid">
       <div><img src="wordmark-light.webp" alt="Ephatá Digital" width="716" height="220"><p style="margin-top:18px;max-width:340px">Criação de sites e automações para indústrias e construtoras que querem ser encontradas e escolhidas.</p><p style="margin-top:12px">Joinville (SC) · Atendimento em todo o Brasil</p></div>
       <div><h4>Navegação</h4><ul><li><a href="#projetos">Projetos</a></li><li><a href="#conceito">Conceito</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#processo">Processo</a></li><li><a href="#orcamento">Orçamento</a></li></ul></div>
-      <div><h4>Contato</h4><ul><li><a data-wa="Olá! Vim pelo site da Ephatá Digital." href="#">WhatsApp (47) 99618-4056</a></li><li><a href="https://www.instagram.com/ephatadigital" target="_blank" rel="noopener">Instagram @ephatadigital</a></li></ul></div>
+      <div><h4>Contato</h4><ul><li><a data-wa="Olá! Vim pelo site da Ephatá Digital." href="#">WhatsApp (47) 99618-4056</a></li><li><a href="mailto:contato@ephatadigital.com.br">contato@ephatadigital.com.br</a></li><li><a href="https://www.instagram.com/ephatadigital" target="_blank" rel="noopener">Instagram @ephatadigital</a></li><li><a href="/politica-de-privacidade.html">Política de Privacidade</a></li><li><a href="#" data-cookie-prefs>Preferências de cookies</a></li></ul></div>
     </div>
     <div class="base"><span>© 2026 Ephatá Digital. Todos os direitos reservados.</span><span>Abre-te.</span></div>
   </div>
@@ -676,5 +676,107 @@ form.addEventListener("submit", e => {
 });
 }
 </script>
+<!-- =====================================================================
+     EPHATÁ DIGITAL · Aviso de cookies + Google Analytics 4 + Pixel da Meta
+     Onde colar: no index.html e na politica-de-privacidade.html,
+     logo ANTES da tag </body> (depois de todos os outros <script>).
+     O que trocar: apenas as duas linhas marcadas com ▶ TROCAR, abaixo.
+     ===================================================================== -->
+<style>
+#ck{position:fixed;left:20px;right:20px;bottom:20px;z-index:200;max-width:520px;margin-left:auto;background:#1f2a31;color:#f6efe6;border:1px solid rgba(246,239,230,.12);border-radius:22px;padding:22px 24px;box-shadow:0 24px 60px -20px rgba(0,0,0,.7);font:15px/1.55 "Manrope",system-ui,sans-serif}
+#ck[hidden]{display:none}
+#ck strong{display:block;font:600 17px "Sora",system-ui,sans-serif;margin-bottom:6px}
+#ck p{margin:0;color:#ece2d4}
+#ck a{color:#e0661f}
+#ck .ck-b{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+#ck button{min-height:46px;padding:0 22px;border-radius:999px;font:600 15px "Manrope",system-ui,sans-serif;cursor:pointer;border:1px solid transparent}
+#ck .ck-ok{background:#e0661f;color:#141b20}
+#ck .ck-ok:hover{background:#ec742c}
+#ck .ck-no{background:transparent;color:#f6efe6;border-color:rgba(246,239,230,.28)}
+#ck .ck-no:hover{border-color:#e0661f;color:#e0661f}
+@media (max-width:560px){#ck{left:12px;right:12px;bottom:12px;padding:18px}#ck button{flex:1}}
+</style>
+
+<div id="ck" role="dialog" aria-labelledby="ck-t" aria-describedby="ck-d" hidden>
+  <strong id="ck-t">Sua privacidade importa</strong>
+  <p id="ck-d">Usamos cookies para entender como o site é usado e medir nossos anúncios. Você escolhe. Saiba mais na <a href="/politica-de-privacidade.html">Política de Privacidade</a>.</p>
+  <div class="ck-b">
+    <button type="button" class="ck-ok">Aceitar</button>
+    <button type="button" class="ck-no">Recusar</button>
+  </div>
+</div>
+
+<script>
+(() => {
+  const GA_ID    = "G-Z7L9LXP3YV";        // ID do Google Analytics (Site ephata)
+  const PIXEL_ID = "000000000000000";     // ▶ TROCAR pelo ID do Pixel da Meta (só números)
+
+  const KEY = "ephata_cookies";           // guarda a escolha da pessoa: "aceito" ou "recusado"
+  const box = document.getElementById("ck");
+  const read = () => { try { return localStorage.getItem(KEY); } catch (_) { return null; } };
+  const save = v => { try { localStorage.setItem(KEY, v); } catch (_) {} };
+  let ativo = false;
+
+  function carregar() {
+    if (ativo) return; ativo = true;
+    // Google Analytics 4
+    if (!GA_ID.includes("XXXX")) {
+      const s = document.createElement("script");
+      s.async = true; s.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_ID;
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { dataLayer.push(arguments); };
+      gtag("js", new Date()); gtag("config", GA_ID);
+    }
+    // Pixel da Meta (código oficial)
+    if (!/^0+$/.test(PIXEL_ID)) {
+      !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+      n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+      document,"script","https://connect.facebook.net/en_US/fbevents.js");
+      fbq("init", PIXEL_ID); fbq("track", "PageView");
+    }
+  }
+
+  function evento(nomeGA, dados, nomeMeta) {
+    if (!ativo) return;
+    if (window.gtag) gtag("event", nomeGA, dados || {});
+    if (window.fbq && nomeMeta) fbq("track", nomeMeta);
+  }
+
+  // Clique em qualquer botão de WhatsApp → "click_whatsapp" (GA4) e "Contact" (Meta)
+  document.addEventListener("click", e => {
+    const a = e.target.closest('a[href*="wa.me"]');
+    if (a && !a.closest("#qf")) evento("click_whatsapp", { texto: a.textContent.trim().slice(0, 60) }, "Contact");
+  });
+
+  // Formulário de orçamento enviado sem erros → "generate_lead" (GA4) e "Lead" (Meta)
+  const form = document.getElementById("qf");
+  if (form) form.addEventListener("submit", () => setTimeout(() => {
+    if (form.querySelector(".err:not(:empty)")) return;
+    const d = new FormData(form);
+    evento("generate_lead", { servico: d.get("servico") || "", segmento: d.get("segmento") || "" }, "Lead");
+  }, 0));
+
+  // Aviso de cookies
+  const escolha = read();
+  if (escolha === "aceito") carregar();
+  else if (!escolha) box.hidden = false;
+
+  box.querySelector(".ck-ok").onclick = () => { save("aceito"); box.hidden = true; carregar(); };
+  box.querySelector(".ck-no").onclick = () => {
+    const antes = read(); save("recusado"); box.hidden = true;
+    if (antes === "aceito") location.reload();   // desliga o que já estava carregado
+  };
+
+  // Links "Preferências de cookies" reabrem o aviso
+  document.addEventListener("click", e => {
+    if (e.target.closest("[data-cookie-prefs]")) { e.preventDefault(); box.hidden = false; }
+  });
+})();
+</script>
+<!-- ===================== fim do bloco Ephatá ===================== -->
+
 </body>
 </html>
