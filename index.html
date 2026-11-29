@@ -261,6 +261,9 @@ p{margin:0}
 .chip.hot::before{background:#fff;box-shadow:none}
 @keyframes bob{50%{transform:translateY(-5px)}}
 @media(max-width:800px){.voice{grid-template-columns:1fr}}
+.voice+.voice{margin-top:24px}
+.voice.flip::before{right:auto;left:-12%}
+@media(min-width:801px){.voice.flip .vq{order:2}}
 @media(prefers-reduced-motion:reduce){.crow,.chip{animation:none}.crow{flex-wrap:wrap;width:auto}.crow>.dup{display:none}}
 
 /* quem cuida do projeto */
@@ -277,6 +280,23 @@ p{margin:0}
 .me .who span{display:block;font:500 15px var(--fb);color:#4b575e;letter-spacing:0;margin-top:4px}
 .me .btn{margin-top:30px}
 @media(max-width:900px){.me .grid{grid-template-columns:1fr}.me .ph{max-width:420px;margin-right:16px}}
+
+/* dúvidas frequentes */
+.faq{background:var(--cream);color:var(--ink);padding:clamp(40px,6vw,80px) 0 clamp(40px,5vw,70px);border-top:1px solid rgba(20,27,32,.08)}
+.faq .grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(30px,5vw,80px);align-items:start}
+.faq .lbl{font-weight:600;color:var(--terra2);margin-bottom:16px;font-size:15px}
+.faq h2{font-size:clamp(32px,4vw,52px);line-height:1.06}
+.faq .head>p:not(.lbl){margin-top:18px;color:#4b575e;max-width:400px}
+.faq .btn{margin-top:26px}
+.qa{border-bottom:1px solid rgba(20,27,32,.14)}
+.qa:first-child{border-top:1px solid rgba(20,27,32,.14)}
+.qa summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font:600 clamp(17px,1.6vw,20px)/1.35 var(--fd);letter-spacing:-.01em;min-height:44px}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"+";flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;border:1.5px solid rgba(20,27,32,.2);font:500 20px/1 var(--fb);color:var(--terra2);transition:transform .3s,background .3s,color .3s,border-color .3s}
+.qa[open] summary::after{transform:rotate(45deg);background:var(--terra);border-color:var(--terra);color:#fff}
+.qa summary:hover{color:var(--terra2)}
+.qa p{color:#4b575e;padding:0 50px 24px 0;font-size:16.5px}
+@media(max-width:900px){.faq .grid{grid-template-columns:1fr}.qa p{padding-right:0}}
 
 /* orçamento */
 .quote{background:var(--cream);color:var(--ink);padding:40px 0 130px}
@@ -340,6 +360,7 @@ footer .base{margin-top:56px;padding-top:24px;border-top:1px solid rgba(246,239,
 @media(max-width:600px){.shot .ctag{font-size:10px;padding:4px 8px;bottom:10px;right:10px}}
 @media(max-width:900px){.shot.wide{min-height:0}}
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quanto tempo leva para o meu site ficar pronto?", "acceptedAnswer": {"@type": "Answer", "text": "Depende do tipo de site que você escolher. Um site mais simples e direto fica pronto mais rápido; um site com animações, abertura em vídeo ou efeitos especiais no topo leva mais tempo para ser produzido. O prazo exato vem escrito na proposta, e você acompanha cada etapa: estrutura, textos e visual são aprovados com você antes da programação."}}, {"@type": "Question", "name": "Quanto custa um site?", "acceptedAnswer": {"@type": "Answer", "text": "O investimento varia conforme o projeto: quantidade de páginas, recursos como animações e vídeos, e os objetivos da sua empresa. Por isso cada cliente recebe uma proposta sob medida. Conte um pouco sobre o seu negócio no formulário ou no WhatsApp e você recebe um orçamento claro, sem compromisso."}}, {"@type": "Question", "name": "O que eu preciso enviar para começar?", "acceptedAnswer": {"@type": "Answer", "text": "Basicamente: seu logo, fotos de obras, produtos ou da estrutura da empresa, e as informações dos seus serviços. Os textos podem ser criados em conjunto com você ou, se preferir, a Ephatá cuida de tudo, com uma linguagem que o seu cliente entende."}}, {"@type": "Question", "name": "Meu site vai aparecer no Google?", "acceptedAnswer": {"@type": "Answer", "text": "Todo site é entregue preparado para o Google: rápido, adaptado ao celular, com a estrutura e as informações que o buscador usa para entender o que você faz e onde atende. A posição nos resultados também depende da concorrência e do tempo. Para acelerar, criamos landing pages por serviço, prontas para Google Ads."}}, {"@type": "Question", "name": "Já tenho um site antigo. Vocês conseguem modernizar?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Fazemos um diagnóstico do site atual e redesenhamos visual, textos e velocidade, mantendo o endereço que seus clientes já conhecem e aproveitando o que já funciona."}}, {"@type": "Question", "name": "O site funciona bem no celular?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Todos os projetos são pensados primeiro para o celular, que é por onde a maioria das pessoas acessa, e depois ajustados para o computador."}}, {"@type": "Question", "name": "Vocês atendem empresas fora de Joinville?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. O estúdio fica em Joinville (SC), mas o atendimento é para todo o Brasil. Todo o processo funciona a distância, com reuniões online e acompanhamento pelo WhatsApp."}}]}</script>
 </head>
 <body>
 <div class="grain" aria-hidden="true"></div>
@@ -416,6 +437,19 @@ footer .base{margin-top:56px;padding-top:24px;border-top:1px solid rgba(246,239,
         <div class="crow s"><span class="chip">Mais gente conhecendo a J&amp;H</span><span class="chip">Navegação fácil</span><span class="chip hot">Recomendamos com confiança</span><span class="chip dup" aria-hidden="true">Mais gente conhecendo a J&amp;H</span><span class="chip dup" aria-hidden="true">Navegação fácil</span><span class="chip hot dup" aria-hidden="true">Recomendamos com confiança</span></div>
       </div>
     </figure>
+    <figure class="voice flip rv">
+      <div class="vq">
+        <span class="q" aria-hidden="true">“</span>
+        <blockquote><p>Hoje transmitimos mais <em>profissionalismo, confiança e credibilidade.</em></p></blockquote>
+        <figcaption><i></i><div><b>Marcus Baggio</b><span>Sócio da Tecville</span></div></figcaption>
+        <details><summary>Ler depoimento completo</summary><p>“O novo site elevou a forma como apresentamos nossa empresa ao mercado. Hoje transmitimos mais profissionalismo, confiança e credibilidade, além de termos muito mais segurança ao compartilhar nossa presença digital com clientes e parceiros.”</p></details>
+      </div>
+      <div class="chips" aria-label="Destaques do depoimento da Tecville">
+        <div class="crow"><span class="chip hot">Mais profissionalismo</span><span class="chip">Nova presença no mercado</span><span class="chip">Confiança</span><span class="chip hot dup" aria-hidden="true">Mais profissionalismo</span><span class="chip dup" aria-hidden="true">Nova presença no mercado</span><span class="chip dup" aria-hidden="true">Confiança</span></div>
+        <div class="crow r"><span class="chip">Credibilidade</span><span class="chip hot">Orgulho de compartilhar</span><span class="chip">Clientes e parceiros</span><span class="chip dup" aria-hidden="true">Credibilidade</span><span class="chip hot dup" aria-hidden="true">Orgulho de compartilhar</span><span class="chip dup" aria-hidden="true">Clientes e parceiros</span></div>
+        <div class="crow s"><span class="chip">Imagem à altura da empresa</span><span class="chip">Segurança</span><span class="chip hot">Site que representa</span><span class="chip dup" aria-hidden="true">Imagem à altura da empresa</span><span class="chip dup" aria-hidden="true">Segurança</span><span class="chip hot dup" aria-hidden="true">Site que representa</span></div>
+      </div>
+    </figure>
   </div>
 </section>
 
@@ -469,6 +503,28 @@ footer .base{margin-top:56px;padding-top:24px;border-top:1px solid rgba(246,239,
   </div>
 </section>
 
+<section class="faq" id="duvidas">
+  <div class="wrap">
+    <div class="grid">
+      <div class="head rv">
+        <p class="lbl">Dúvidas frequentes</p>
+        <h2>Antes de abrir a porta, tire suas dúvidas.</h2>
+        <p>Não encontrou o que procurava? Fale direto com a Fabiane.</p>
+        <a class="btn btn-d" data-wa="Olá! Tenho uma dúvida sobre os serviços da Ephatá Digital." href="https://wa.me/5547996184056" target="_blank" rel="noopener">Perguntar no WhatsApp</a>
+      </div>
+      <div class="list rv">
+        <details class="qa"><summary>Quanto tempo leva para o meu site ficar pronto?</summary><p>Depende do tipo de site que você escolher. Um site mais simples e direto fica pronto mais rápido; um site com animações, abertura em vídeo ou efeitos especiais no topo leva mais tempo para ser produzido. O prazo exato vem escrito na proposta, e você acompanha cada etapa: estrutura, textos e visual são aprovados com você antes da programação.</p></details>
+        <details class="qa"><summary>Quanto custa um site?</summary><p>O investimento varia conforme o projeto: quantidade de páginas, recursos como animações e vídeos, e os objetivos da sua empresa. Por isso cada cliente recebe uma proposta sob medida. Conte um pouco sobre o seu negócio no formulário ou no WhatsApp e você recebe um orçamento claro, sem compromisso.</p></details>
+        <details class="qa"><summary>O que eu preciso enviar para começar?</summary><p>Basicamente: seu logo, fotos de obras, produtos ou da estrutura da empresa, e as informações dos seus serviços. Os textos podem ser criados em conjunto com você ou, se preferir, a Ephatá cuida de tudo, com uma linguagem que o seu cliente entende.</p></details>
+        <details class="qa"><summary>Meu site vai aparecer no Google?</summary><p>Todo site é entregue preparado para o Google: rápido, adaptado ao celular, com a estrutura e as informações que o buscador usa para entender o que você faz e onde atende. A posição nos resultados também depende da concorrência e do tempo. Para acelerar, criamos landing pages por serviço, prontas para Google Ads.</p></details>
+        <details class="qa"><summary>Já tenho um site antigo. Vocês conseguem modernizar?</summary><p>Sim. Fazemos um diagnóstico do site atual e redesenhamos visual, textos e velocidade, mantendo o endereço que seus clientes já conhecem e aproveitando o que já funciona.</p></details>
+        <details class="qa"><summary>O site funciona bem no celular?</summary><p>Sim. Todos os projetos são pensados primeiro para o celular, que é por onde a maioria das pessoas acessa, e depois ajustados para o computador.</p></details>
+        <details class="qa"><summary>Vocês atendem empresas fora de Joinville?</summary><p>Sim. O estúdio fica em Joinville (SC), mas o atendimento é para todo o Brasil. Todo o processo funciona a distância, com reuniões online e acompanhamento pelo WhatsApp.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="quote" id="orcamento">
   <div class="wrap grid">
     <div class="rv">
@@ -507,7 +563,7 @@ footer .base{margin-top:56px;padding-top:24px;border-top:1px solid rgba(246,239,
   <div class="wrap">
     <div class="grid">
       <div><img src="wordmark-light.webp" alt="Ephatá Digital" width="716" height="220"><p style="margin-top:18px;max-width:340px">Criação de sites e automações para indústrias e construtoras que querem ser encontradas e escolhidas.</p><p style="margin-top:12px">Joinville (SC) · Atendimento em todo o Brasil</p></div>
-      <div><h4>Navegação</h4><ul><li><a href="#projetos">Projetos</a></li><li><a href="#conceito">Conceito</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#processo">Processo</a></li><li><a href="#orcamento">Orçamento</a></li></ul></div>
+      <div><h4>Navegação</h4><ul><li><a href="#projetos">Projetos</a></li><li><a href="#conceito">Conceito</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#processo">Processo</a></li><li><a href="#duvidas">Dúvidas</a></li><li><a href="#orcamento">Orçamento</a></li></ul></div>
       <div><h4>Contato</h4><ul><li><a data-wa="Olá! Vim pelo site da Ephatá Digital." href="#">WhatsApp (47) 99618-4056</a></li><li><a href="mailto:contato@ephatadigital.com.br">contato@ephatadigital.com.br</a></li><li><a href="https://www.instagram.com/ephatadigital" target="_blank" rel="noopener">Instagram @ephatadigital</a></li><li><a href="/politica-de-privacidade.html">Política de Privacidade</a></li><li><a href="#" data-cookie-prefs>Preferências de cookies</a></li></ul></div>
     </div>
     <div class="base"><span>© 2026 Ephatá Digital. Todos os direitos reservados.</span><span>Abre-te.</span></div>
@@ -527,7 +583,6 @@ const PROJECTS = [
   { t: "J&H Soluções Industriais", k: "Site institucional", d: "Site institucional para uma empresa do setor industrial, organizado para apresentar serviços e gerar pedidos de orçamento.", u: "https://jehsolucoesindustriais.com/", bg: "#1f2a31", fg: "#f6efe6", sh: "linear-gradient(140deg,#34444f,#11181c)", m: "J&H", img: "jeh.webp", pc: "jeh-pc.webp", rec: "jeh-rec", ar: "1900/840", o: ["#e0661f", "#6c8796"] },
   { t: "J&H Exaustão Industrial", k: "Página de serviço", d: "Página dedicada a uma linha de serviço específica, para comunicar a solução com clareza e levar ao contato.", u: "https://exaustao.jehsolucoesindustriais.com/", bg: "#e8edef", fg: "#17232b", sh: "linear-gradient(140deg,#9fb3bf,#3d525e)", m: "Exaustão", img: "exaustao.webp", pc: "exaustao-pc.webp", rec: "exaustao-rec", o: ["#ffffff", "#e0661f"] },
   { t: "Tecville", k: "Site com 9 páginas", d: "Site completo, com várias páginas de conteúdo e pedido de orçamento, pensado para o celular e o computador.", u: "https://tecville.com.br/", bg: "#e0661f", fg: "#fff", sh: "linear-gradient(140deg,#1f2a31,#3b4c57)", m: "Tecville", img: "tecville.webp", pc: "tecville-pc.webp", o: ["#e0661f", "#f6efe6"] },
-  { t: "Lumiá Velas Aromáticas", k: "Site de marca", d: "Presença digital para uma marca de velas aromáticas artesanais, com visual que transmite aconchego e cuidado artesanal.", u: "https://lumiavelas.lovable.app/", bg: "#f3e6d6", fg: "#3b2a1e", sh: "linear-gradient(140deg,#e9d3b8,#c79a6a)", m: "Lumiá", img: "lumia.webp", pc: "lumia-pc.webp", rec: "lumia-rec", o: ["#fff3df", "#e0661f"] },
   { t: "Basalto Construtora", k: "Projeto conceito · Construção civil", d: "Projeto criado pela Ephatá para mostrar o que um site de construtora pode ser: abertura em vídeo aéreo que vai do canteiro à entrega das chaves.", u: "https://claude.ai/artifact/UYDhmYPgcEorXmJjqgTHHS", bg: "#1b1d1f", fg: "#ece5d8", sh: "#0e1216", vid: "basalto.mp4", poster: "basalto.jpg", logo: "basalto-logo.png" }
 ];
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -536,7 +591,7 @@ document.getElementById("stack").innerHTML = PROJECTS.map((p, i) => `
   <article class="card" style="--i:${i};--bgc:${p.bg};--fgc:${p.fg}">
     <div class="info">
       <div><span class="type">${esc(p.k)}</span><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p></div>
-      ${p.vid ? "" : `<a class="go" href="${esc(p.u)}" target="_blank" rel="noopener">Ver site no ar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M9 7h8v8"/></svg></a>`}
+      <a class="go" href="${esc(p.u)}" target="_blank" rel="noopener">${p.vid ? "Ver site modelo" : "Ver site no ar"} <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
     </div>
     <div class="shot${p.vid || p.rec || p.pc ? " wide" : ""}" style="--shc:${p.sh};--ar:${p.ar || (p.rec ? "1900/911" : p.vid ? "16/9" : "16/10")}">
       ${p.vid ? `<video class="film" src="${p.vid}" poster="${p.poster}" muted loop playsinline preload="none"></video><div class="mini" aria-hidden="true">
