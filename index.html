@@ -289,6 +289,7 @@ p{margin:0}
 .vz summary::after{content:"+";font-size:19px;line-height:1;transition:transform .3s}
 .vz details[open] summary::after{transform:rotate(45deg)}
 .vz details p{color:rgba(246,239,230,.78);line-height:1.6;padding-bottom:12px}
+.vpt{display:none}
 .vfita{margin-top:18px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
 .vfita div{display:flex;width:max-content;animation:mq 42s linear infinite}
 .vfita span{flex:none;font-weight:600;font-size:15px;color:#4b575e;padding:8px 20px;display:flex;align-items:center;gap:12px}
@@ -297,7 +298,16 @@ p{margin:0}
 @media(max-width:800px){
  .vozes{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-inline:calc(-1*max(5vw,20px));padding-inline:max(5vw,20px);scroll-padding-inline:max(5vw,20px)}
  .vozes::-webkit-scrollbar{display:none}
- .vz{flex:0 0 86%;scroll-snap-align:start;padding:22px 22px 10px}
+ .vozes{gap:20px;margin-top:22px}
+ .vz{flex:0 0 87%;scroll-snap-align:start;background:none;color:var(--ink);border-radius:0;padding:2px 0 2px 16px;border-left:2px solid var(--terra)}
+ .vz::before,.vz figcaption i{display:none}
+ .vozes::after{content:"";flex:0 0 calc(13% - 20px)}
+ .vz blockquote p{font-size:18px;line-height:1.3;max-width:none}.vz em{color:var(--terra2)}
+ .vz figcaption{margin-top:8px;padding-right:48px}.vz figcaption b{font-size:14px}.vz figcaption span{font-size:13px;color:#5b6870}
+ .vz details{margin:-41px 0 0}.vz summary{display:flex;width:44px;height:44px;margin-left:auto;justify-content:center;font-size:0;color:var(--terra2)}.vz summary::after{font-size:24px}
+ .vz details p{color:#4b575e;padding-right:4px}
+ .vpt{display:flex;gap:2px;margin:6px 0 0 -4px}.vpt button{all:unset;cursor:pointer;padding:12px 4px}.vpt button::before{content:"";display:block;width:22px;height:3px;border-radius:3px;background:rgba(20,27,32,.18);transition:background .3s,width .3s}.vpt button.on::before{background:var(--terra);width:34px}.vpt button:focus-visible{outline:2px solid var(--terra)}
+ .vfita{margin-top:0}.vfita span{font-size:13.5px;padding:4px 14px;gap:9px}.vfita span::before{width:5px;height:5px}
  .vz figcaption div{display:grid}
 }
 @media(prefers-reduced-motion:reduce){.vfita div{animation:none;flex-wrap:wrap;width:auto}.vfita [aria-hidden]{display:none}}
@@ -510,6 +520,7 @@ footer .base{margin-top:56px;padding-top:24px;border-top:1px solid rgba(246,239,
         <details><summary>Ler depoimento completo</summary><p>“O novo site elevou a forma como apresentamos nossa empresa ao mercado. Hoje transmitimos mais profissionalismo, confiança e credibilidade, além de termos muito mais segurança ao compartilhar nossa presença digital com clientes e parceiros.”</p></details>
       </figure>
     </div>
+    <div class="vpt" id="vpt"><button type="button" class="on" aria-label="Ver depoimento da J&amp;H"></button><button type="button" aria-label="Ver depoimento da Tecville"></button></div>
     <div class="vfita" aria-label="O que os clientes destacam"><div><span>Fechando mais serviços</span><span>Mais profissionalismo</span><span>Novos contatos</span><span>Credibilidade</span><span>Elogios de clientes</span><span>Site que representa</span><span>Crescimento da empresa</span><span>Orgulho de compartilhar</span><span aria-hidden="true">Fechando mais serviços</span><span aria-hidden="true">Mais profissionalismo</span><span aria-hidden="true">Novos contatos</span><span aria-hidden="true">Credibilidade</span><span aria-hidden="true">Elogios de clientes</span><span aria-hidden="true">Site que representa</span><span aria-hidden="true">Crescimento da empresa</span><span aria-hidden="true">Orgulho de compartilhar</span></div></div>
   </div>
 </section>
@@ -776,13 +787,16 @@ document.getElementById("ano").textContent = new Date().getFullYear();
   new IntersectionObserver(es => { const v = es[0].isIntersecting; if (v && !on) { on = true; quadro(); } on = v; }, { rootMargin: "20% 0px" }).observe(sec);
   addEventListener("resize", () => pinta(cur < 0 ? alvo() : cur)); pinta(alvo());
   /* depoimentos: no computador entram em profundidade; no celular passam sozinhos ate a pessoa tocar */
-  const vz = document.getElementById("vozes"), vs = [...vz.children];
+  const vz = document.getElementById("vozes"), vs = [...vz.children], pt = [...document.querySelectorAll("#vpt button")];
+  let parou = false;
+  vz.addEventListener("scroll", () => { const n = vz.scrollLeft > (vz.scrollWidth - vz.clientWidth) / 2 ? 1 : 0; pt.forEach((b, i) => b.classList.toggle("on", i === n)); }, { passive: true });
+  pt.forEach((b, i) => b.addEventListener("click", () => { parou = true; vz.scrollTo({ left: i ? vz.scrollWidth : 0, behavior: calmo ? "auto" : "smooth" }); }));
   if (!calmo) {
     const ent = () => { if (innerWidth <= 800) { vs.forEach(e => e.style.transform = ""); return; } const r = vz.getBoundingClientRect(), u = Math.min(1, Math.max(0, (innerHeight - r.top) / (innerHeight * .55))), v = 1 - u * u * (3 - 2 * u); vs.forEach((e, i) => e.style.transform = `perspective(1100px) translate3d(${(i ? 1 : -1) * v * 90}px,${v * (i ? 90 : 50)}px,0) rotateY(${(i ? -1 : 1) * v * 16}deg)`); };
     addEventListener("scroll", ent, { passive: true }); addEventListener("resize", ent); ent();
     let tocou = false, vis = false; ["pointerdown", "touchstart", "focusin"].forEach(n => vz.addEventListener(n, () => tocou = true, { passive: true }));
     new IntersectionObserver(es => vis = es[0].isIntersecting, { threshold: .6 }).observe(vz);
-    setInterval(() => { if (tocou || !vis || innerWidth > 800) return; const fim = vz.scrollLeft > 40; vz.scrollTo({ left: fim ? 0 : vz.scrollWidth, behavior: "smooth" }); }, 5000);
+    setInterval(() => { if (tocou || parou || !vis || innerWidth > 800) return; const fim = vz.scrollLeft > 40; vz.scrollTo({ left: fim ? 0 : vz.scrollWidth, behavior: "smooth" }); }, 5000);
   }
   /* profundidade leve na foto de quem cuida do projeto */
   const f = document.querySelector(".me .ph"), tx = f.nextElementSibling;
